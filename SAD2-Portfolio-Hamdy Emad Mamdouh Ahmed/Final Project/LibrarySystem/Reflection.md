@@ -1,0 +1,3 @@
+- What I learned: Applying design principles and patterns.
+- What was challenging: Organizing test cases.
+- What I improved: Better code structure.
